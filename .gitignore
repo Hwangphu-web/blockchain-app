@@ -1,0 +1,19 @@
+# Node modules — QUAN TRỌNG: bỏ qua folder này
+node_modules/
+client/node_modules/
+
+# Build output
+build/
+client/build/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Truffle
+.dapp_history
+node_modules/

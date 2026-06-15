@@ -1,0 +1,156 @@
+/* client/src/App.css */
+
+.App {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 50px;
+  background: #eef2f7;
+  color: #333;
+  min-height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  display: inline-block;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  margin-bottom: 20px;
+  vertical-align: top;
+  margin-right: 15px;
+}
+
+h2, h3 {
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+#balance {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #28a745;
+  margin: 10px 0;
+}
+
+#account {
+  font-size: 0.8rem;
+  color: #666;
+  word-break: break-all;
+  background: #f8f9fa;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 15px auto;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+#status {
+  margin-top: 15px;
+  font-weight: 500;
+  min-height: 24px;
+}
+
+/* Các class trạng thái */
+.success {
+  color: #28a745;
+}
+
+.error {
+  color: #dc3545;
+}
+
+/* CSS cho Danh bạ và Lịch sử */
+.list-box {
+  text-align: left;
+  max-height: 250px;
+  overflow-y: auto;
+  padding: 5px;
+}
+
+.item {
+  background: #f8f9fa;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  transition: 0.2s;
+}
+
+.contact-item {
+  cursor: pointer;
+}
+
+.contact-item:hover {
+  background: #e9ecef;
+  border-color: #007bff;
+}
+
+.name {
+  font-weight: bold;
+  display: block;
+  color: #007bff;
+  font-size: 0.9rem;
+}
+
+.addr {
+  font-size: 0.7rem;
+  color: #777;
+  word-break: break-all;
+}
+
+.history-item {
+  font-size: 0.85rem;
+}
+
+.history-item b {
+  color: #28a745;
+}
+
+.time {
+  font-size: 0.7rem;
+  color: #999;
+  display: block;
+  margin-top: 4px;
+}
+
+/* Tùy chỉnh thanh cuộn cho list-box */
+.list-box::-webkit-scrollbar {
+  width: 5px;
+}
+.list-box::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
